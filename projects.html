@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projets - Gauthier KAZADI</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://unpkg.com/three@0.154.0/build/three.min.js"></script>
+</head>
+<body>
+  <header>
+  <h1>Gauthier KAZADI</h1>
+    <nav id="navbar">
+      <a href="index.html">Accueil</a>
+      <a href="skills.html">Compétences</a>
+      <a href="projects.html">Projets</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <button class="burger" id="burgerBtn" aria-label="Menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+  <main>
+    <section id="projects" class="animate-on-scroll">
+      <h3>Mes Projets</h3>
+      <p class="muted">Exemples classés par domaine — cliquez sur un projet pour voir la page détaillée.</p>
+
+      <nav class="category-nav">
+        <a href="#dev" class="cat-link">Développement web</a>
+        <a href="#design" class="cat-link">Design graphique</a>
+        <a href="#cm" class="cat-link">Community Manager</a>
+      </nav>
+
+      <section id="dev" class="category-section">
+        <h4>Développement web</h4>
+        <div id="devGrid" class="projects-grid" aria-live="polite">
+          Les projets de développement seront insérés ici dynamiquement via scripts.js
+               Pour ajouter un projet : modifie le tableau `devProjects` dans `scripts.js`
+        </div>
+      </section>
+
+      <section id="design" class="category-section">
+        <h4>Design graphique</h4>
+        <div id="designGrid" class="projects-grid" aria-live="polite">
+          <!-- Les projets de design sont affichés ici. Cliquer sur une image ouvrira le contenu dans une modal. -->
+        </div>
+      </section>
+
+      <section id="cm" class="category-section">
+        <h4>Community Manager</h4>
+        <div id="cmGrid" class="projects-grid" aria-live="polite">
+          <!-- Projets CM : image clicable, titre et description, pas de liens externes par défaut -->
+        </div>
+      </section>
+    </section>
+  </main>
+  
+  <!-- Modal pour afficher visuels / contenu des projets design / CM -->
+  <div id="projectModal" class="modal" aria-hidden="true">
+    <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" aria-label="Fermer">✕</button>
+      <h3 id="modalTitle"></h3>
+      <img id="modalImage" src="" alt="" />
+      <p id="modalDesc"></p>
+    </div>
+  </div>
+  <footer>
+  <p>© 2025 Gauthier KAZADI</p>
+  </footer>
+  <script src="scripts.js"></script>
+</body>
+</html>
